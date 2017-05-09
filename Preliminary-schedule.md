@@ -1,7 +1,7 @@
 16th of May:
 	- Koen: Finishing Neat setup and runthrough of the level.
 	- Alex: Evolutionary Behaviour tree first implementation.
-	- Christoph: Make diagraph and lookup input/output of the game
+	- Christoph: Make diagram and lookup input/output of the game
 	
 23rd of May:
 	- EBT and NEAT first agents running
